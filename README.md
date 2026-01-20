@@ -1,2 +1,2 @@
 # CV-
-Just testing
+This is my sample CV.

@@ -3,11 +3,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>My CV</title>
+    <style>
+        body{
+            font-size:  21px;
+            background: rgb(255, 255, 255);
+        }
+        .index-box {
+            border: 2px solid #333;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+        }
+        .index-box h3 {
+            margin-top: 0;
+            color: #333;
+        }
+        .index-box ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .index-box li {
+            margin: 8px 0;
+        }
+        .index-box a {
+            text-decoration: none;
+            color: #0066cc;
+        }
+        .index-box a:hover {
+            text-decoration: underline;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Hello I am Udam</h1>
-    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, accusantium sint cumque commodi dolore quod aliquid dicta dolorem iusto nemo quisquam, non beatae ab. Porro molestiae neque beatae est veniam.</p>
+    <h1 style="text-align: center;">Sample CV</h1>
+
+
+    <table width="100%">
+        <tr>
+            <td width="60%">
+                <table>
+                    <tr>
+                        <td><img src="images/blackhathacker.jpg" alt="my profile picture"; width="200px"; height="200px"></td>
+                        <td>
+                            <h2 style="color:blue; ">Monyoudom</h2>
+                            <strong>Email: <a href="mailto:monyoudom@gmail.com">monyoudom@gmail.com</a></strong><br>
+                            <strong>Phone: 011222333</strong><br>
+                            <strong>LinkedIn: <a href="https://youtu.be/dQw4w9WgXcQ?si=sQloQ7Lom5hLZ7u0" target="_blank">linked.com/in/monyoudom</a></strong><br>
+                            <strong>Portfolio: <a href="https://youtu.be/dQw4w9WgXcQ?si=sQloQ7Lom5hLZ7u0" target="_blank">github.com/monyoudom</a></strong><br>
+                            <strong>Schedule: <a href="schedule.html" target="_blank">CybersecuritySchedule</a></strong>
+                        </td>
+                    </tr>   
+                </table>
+            </td>
+            <td width="40%" valign="top">
+                <div class="index-box">
+                    <h3>Content</h3>
+                    <ul>
+                        <li><a href="#professional-summary">Professional Summary</a></li>
+                        <li><a href="#work-experience">Work Experience</a></li>
+                        <li><a href="#technical-skills">Technical Skills</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#interests">Interests & Hobbies</a></li>
+                        <li><a href="#location">Location</a></li>
+                    </ul>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <hr>
+    <h2 id="professional-summary" style="color: orange;">Professional Summary</h2>
+    <p>Dedicated and Committed</p>
+    <h2 id="work-experience" style="color: orange">Work Experience</h2>
+    <h3>CISO | NoPeaceCorp</h3>
+    <p>January 2033 - <em>Present</em></p>
+    <ul>
+        <li>Assessed and managed cybersecurity risks</li>
+        <li>Created and enforced security policies and procedures</li>
+        <li>Worked closly with related departments to develop security strategies</li>
+    </ul>
+
+    <h3>Junior SOC analyst | NoPeaceCorp</h3>
+    <p>January 2030 - <em>2033</em></p>
+    <ul>
+        <li>Analysed thousands of alerts and triges</li>
+        <li>Handled extreme ransomware with incident response team</li>
+        <li>Involved in APT threat hunting</li>
+    </ul>
+    <hr>
+    <h2 id="technical-skills" style="color: orangered">Technical Skills</h2>
+    <table border="1" width="100%">
+       <tr>
+            <td><strong>Category</strong></td>
+            <td><strong>Proficiencies</strong></td>
+       </tr>
+       <tr>
+            <td><strong>Languages</strong></td>
+            <td>C, C++, Assembly, Python, HTML</td>
+       </tr>
+       <tr>
+            <td><strong>Software</strong></td>
+            <td>Git, Wireshark, Calculator</td>
+       </tr>
+       <tr>
+            <td><strong>Soft Skills</strong></td>
+            <td>Public Speaking, Leadership, Conflict Resolution</td>
+       </tr>
+    </table>
     
+    <h2 id="education" style="color: orangered;">Education</h2>
+    <ul>
+            <li><strong>Baccalaureate Degree</strong></li>
+            NGS Preah Sisowath High School
+            <li><strong>Bachelor of Cybersecurity</strong></li>
+            Cambodia Academy of Digital Technology | 2025 - 2029    
+    </ul>
+    <hr>
+    <h2 id="interests" style="color: red;">Interests & Hobbies</h2>
+  
+    <h3>Interests &amp; Hobbies</h3>
+
+    <table width="150%">
+        <tr>
+            <td width="50%">
+                <strong>Creative & Tech</strong>
+                <ul>
+                    <li>Open Source Contributing</li>
+                    <li>Landscape Photography</li>
+                    <li>Building Custom Keyboards</li>
+                </ul>
+            </td>
+            <td width="50%" >
+                <strong>Physical & Wellness</strong>
+                <ul>
+                    <li>Mountain Biking</li>
+                    <li>Long-distance Running</li>
+                    <li>Chess Strategy</li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+<h2 id="location" style="color: red;">Location</h2>
+<iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d17522.598127313322!2d104.82193021268556!3d11.501195570758986!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1s!5e1!3m2!1sen!2skh!4v1768923072058!5m2!1sen!2skh" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 </body>
 </html>
